@@ -24,6 +24,13 @@ and confidence scores.
 - Pandas and NumPy
 - Requests
 - Docker
+## Screenshots
+
+<img width="1920" height="1000" alt="Screenshot (509)" src="https://github.com/user-attachments/assets/a99bf7cc-0061-47c1-866f-dcf1058e39b6" />
+<img width="1920" height="1013" alt="Screenshot (508)" src="https://github.com/user-attachments/assets/7e5a182a-8334-4cd3-b86a-8e616499de9b" />
+<img width="1920" height="1011" alt="Screenshot (507)" src="https://github.com/user-attachments/assets/f8ee6b05-9839-4e17-955b-72a02b016c43" />
+<img width="1920" height="1021" alt="Screenshot (506)" src="https://github.com/user-attachments/assets/0d228f9d-e556-42be-8451-1cd4435c41fe" />
+
 
 ## Project Setup
 
