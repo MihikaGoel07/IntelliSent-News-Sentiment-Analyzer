@@ -36,12 +36,12 @@ env/
 # Data & Models
 # (folders are tracked via .gitkeep so a fresh clone has the structure
 # Docker and the scripts expect; their contents are ignored)
-*.pkl
+# *.pkl
 *.joblib
 data/*
 !data/.gitkeep
-models/*
-!models/.gitkeep
+#models/*
+# !models/.gitkeep
 logs/*
 !logs/.gitkeep
 
